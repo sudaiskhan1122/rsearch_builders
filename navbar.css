@@ -1,0 +1,47 @@
+/* Navbar custom styles */
+.user-dropdown {
+  cursor: pointer;
+}
+.user-icon {
+  color: #333;
+  transition: color 0.2s;
+}
+.user-icon:hover {
+  color: #007bff;
+}
+#userMenu {
+  display: none;
+  position: absolute;
+  top: 120%;
+  right: 0;
+  min-width: 150px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  border-radius: 8px;
+  background: #fff;
+  z-index: 1000;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+#userMenu.show {
+  display: block;
+  opacity: 1;
+}
+#userMenu .dropdown-item {
+  padding: 10px 20px;
+  color: #333;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+#userMenu .dropdown-item:hover {
+  background: #f0f0f0;
+} 
+
+/* Optional: Smooth scroll */
+.testimonials-section .overflow-auto {
+  scroll-behavior: smooth;
+}
+
+/* Optional: hide scrollbar */
+.testimonials-section .overflow-auto::-webkit-scrollbar {
+  display: none;
+}
